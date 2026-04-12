@@ -1,0 +1,10 @@
+# Gradle 构建输出和缓存
+.gradle/
+build/
+
+# 如果是 Android 项目，通常还忽略：
+local.properties
+*.iml
+.idea/
+.cxx/
+captures/
