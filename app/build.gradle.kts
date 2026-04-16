@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.example.visiontrain"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.example.visiontrain"
@@ -62,6 +62,7 @@ dependencies {
     implementation("androidx.compose.material3:material3:1.2.1")
     implementation(libs.androidx.navigation.compose)
     implementation("androidx.compose.material:material-icons-extended")
+    implementation(libs.androidx.compose.material3)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
